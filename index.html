@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+
+<head>
+    
+    <title>Univaram Images</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    
+
+    <nav>
+        <div class="logo">Univaram</div>
+
+        <div class="nav-links">
+            <a href="/index.html">Home</a>
+            <a href="/about.html">About</a>
+            <a href="/contact.html">Contact</a>
+        </div>
+    </nav>
+
+    
+
+    <section class="search-section">
+
+        <h1>Search Beautiful Images</h1>
+
+        <input type="text" id="searchInput" placeholder="Search images...">
+
+        <button onclick="searchImages()">Search</button>
+
+    </section>
+
+    
+
+    <div class="categories">
+
+        <button onclick="loadCategory('Nature')">Nature</button>
+
+        <button onclick="loadCategory('Cars')">Cars</button>
+
+        <button onclick="loadCategory('Technology')">Technology</button>
+
+        <button onclick="loadCategory('Anime')">Anime</button>
+
+        <button onclick="loadCategory('Animals')">Animals</button>
+
+    </div>
+
+
+
+    <div id="images"></div>
+    
+<script src="/script.js"></script>
+
+</body>
+
+</html>
